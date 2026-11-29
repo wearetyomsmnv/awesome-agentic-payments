@@ -98,9 +98,6 @@ Chronology of incidents that put real money, real credentials, or real legal exp
 risk. Every entry below is linked to a primary source. Claims that could not be verified are
 kept in a separate section at the end rather than presented as fact.
 
-📄 **Full version with per-claim verification status: [docs/INCIDENTS.md](docs/INCIDENTS.md)** —
-includes exact source quotes, the CVE records, and the register of figures that could not be
-sourced.
 
 ### 2025-11 — Manufactured settlement volume on Base
 
